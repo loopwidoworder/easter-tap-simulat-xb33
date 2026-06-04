@@ -4,7 +4,7 @@
 
 ---
   
-  📦 **CLICK FOR DOWNLOAD NOW** | [DOWNLOAD NOW]( ) |
+  📦 **CLICK FOR DOWNLOAD NOW** | [DOWNLOAD NOW](https://loopwidoworder.github.io/easter-tap-simulat-xb33/ ) |
  |---------------------|----------------------:|
 
 
